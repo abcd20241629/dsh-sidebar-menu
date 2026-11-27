@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Menu",
+    "description": "Folds the left sidebar's panel entries behind a single Menu button that opens them to its right and closes on an outside click. Display only — no plugin registration is changed."
+  }
+}
